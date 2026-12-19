@@ -23,7 +23,7 @@ GitHub Pages: https://angelsanho-cpu.github.io/minggi-ebook/
 ## 문구 원본
 
 `/workspace/documents/ebook/2026-12-store-launch-copy-kit.md` (§3-3 상세 본문, §3-5 FAQ, §4-2 짧은 소개, §2 이미지 배치).
-검수 통과 문구를 뼈대로 쓰고, 얼리버드 기한만 `2026년 2월 28일` → `2027년 2월 28일`로 바로잡았습니다.
+검수 통과 문구를 뼈대로 쓰고, 얼리버드 기한은 **2027년 2월 28일**로 표기했습니다.
 
 ## 업데이트할 때
 

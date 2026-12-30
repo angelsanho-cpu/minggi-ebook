@@ -83,6 +83,9 @@ a { color: var(--gold-bright); }
   position: absolute;
   left: 12px; top: -48px;
   z-index: 100;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   padding: 10px 14px;
   border-radius: 10px;
   background: var(--gold);
@@ -106,6 +109,7 @@ a { color: var(--gold-bright); }
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  min-height: 44px;
   text-align: center;
   text-decoration: none;
   font-weight: 700;
@@ -165,6 +169,7 @@ a { color: var(--gold-bright); }
 .brand {
   display: inline-flex;
   align-items: center;
+  min-height: 44px;
   gap: 6px;
   min-width: 0;
   color: var(--cream);
@@ -192,8 +197,9 @@ a { color: var(--gold-bright); }
 .btn-header {
   margin-left: auto;
   flex: none;
-  padding: 8px 12px;
-  font-size: 12.5px;
+  min-height: 44px;
+  padding: 10px 14px;
+  font-size: 13px;
   border-radius: 10px;
   white-space: nowrap;
 }
@@ -210,6 +216,9 @@ a { color: var(--gold-bright); }
     margin-right: 22px;
   }
   .header-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     color: var(--muted);
     text-decoration: none;
     font-size: 14px;
@@ -287,6 +296,9 @@ a { color: var(--gold-bright); }
   letter-spacing: -0.02em;
 }
 .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--gold-bright);
   font-weight: 600;
   font-size: 14px;
@@ -1038,6 +1050,107 @@ a { color: var(--gold-bright); }
 }
 
 /* ---------- FAQ ---------- */
+.number-cap {
+  margin: -4px 0 14px;
+  color: var(--cream);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: -0.005em;
+}
+
+/* ---------- 무료로 먼저 (점수 테스트·트래커) ---------- */
+.free-strip {
+  margin: 16px 0 0;
+  padding: 13px 14px;
+  border: 1px dashed var(--line);
+  border-radius: 14px;
+  background: rgba(217, 176, 107, 0.05);
+}
+.free-strip-title {
+  margin: 0 0 9px;
+  color: var(--gold-bright);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.free-links {
+  display: grid;
+  gap: 8px;
+}
+.free-links .btn { width: 100%; }
+.btn-free {
+  min-height: 44px;
+  padding: 10px 13px;
+  font-size: 13.5px;
+  border-radius: 11px;
+}
+@media (min-width: 560px) {
+  .free-links { grid-template-columns: 1fr 1fr; }
+}
+.free-cta {
+  margin: 28px 0 0;
+  padding: 20px 18px;
+  border: 1px solid rgba(217, 176, 107, 0.4);
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, rgba(20, 56, 44, 0.86), rgba(12, 35, 28, 0.7));
+}
+.free-cta-title {
+  margin: 0 0 8px;
+  color: var(--cream);
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(20px, 5.4vw, 26px);
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+.free-cta-desc {
+  margin: 0 0 14px;
+  color: var(--body);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.free-cta-note {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+.stores {
+  display: grid;
+  gap: 7px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+.stores li {
+  padding: 9px 12px;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  background: rgba(7, 24, 18, 0.5);
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+.stores strong { color: var(--cream); font-weight: 700; }
+.footer-cta {
+  margin: 22px 0 6px;
+  padding: 16px 14px;
+  border: 1px dashed var(--line);
+  border-radius: 14px;
+  background: rgba(217, 176, 107, 0.05);
+}
+.footer-cta-title {
+  margin: 0 0 10px;
+  color: var(--gold-bright);
+  font-size: 14.5px;
+  font-weight: 700;
+}
+@media (min-width: 700px) {
+  .buy-buttons .btn:nth-child(3) { grid-column: 1 / -1; }
+  .footer-cta { padding: 20px 22px; }
+}
+
 .faq-list {
   display: grid;
   gap: 10px;
@@ -1135,6 +1248,9 @@ a { color: var(--gold-bright); }
   list-style: none;
 }
 .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--gold-bright);
   font-size: 13.5px;
   font-weight: 600;

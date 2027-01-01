@@ -202,7 +202,13 @@ a { color: var(--gold-bright); }
   font-size: 13px;
   border-radius: 10px;
   white-space: nowrap;
+  /* 모바일: 무료 체험(첫 버튼)이 먼저 눈에 들어오도록 구매 버튼은 한 톤 낮춘다 */
+  color: var(--cream);
+  background: rgba(246, 241, 228, 0.05);
+  border-color: rgba(246, 241, 228, 0.22);
+  box-shadow: none;
 }
+.btn-header:hover { filter: none; background: rgba(246, 241, 228, 0.10); }
 
 @media (min-width: 960px) {
   :root { --header-h: 64px; }
@@ -226,7 +232,16 @@ a { color: var(--gold-bright); }
     padding: 6px 2px;
   }
   .header-nav a:hover { color: var(--cream); }
-  .btn-header { margin-left: 0; padding: 10px 16px; font-size: 14px; }
+  .btn-header {
+    margin-left: 0;
+    padding: 10px 16px;
+    font-size: 14px;
+    color: var(--ink);
+    background: linear-gradient(180deg, #edcb8d 0%, #d7aa5e 100%);
+    border-color: transparent;
+    box-shadow: 0 8px 22px -8px rgba(217, 176, 107, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  }
+  .btn-header:hover { filter: brightness(1.05); background: linear-gradient(180deg, #edcb8d 0%, #d7aa5e 100%); }
 }
 
 /* ---------- 공통 섹션 ---------- */
@@ -370,11 +385,23 @@ a { color: var(--gold-bright); }
   line-height: 1.75;
 }
 .lead strong { color: var(--cream); font-weight: 600; }
+.hero-route {
+  margin: 0 0 10px;
+  padding: 8px 12px;
+  border-left: 3px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  background: rgba(217, 176, 107, 0.07);
+  color: var(--body);
+  font-size: 13px;
+  line-height: 1.55;
+}
+.hero-route strong { color: var(--cream); font-weight: 700; }
+.hero-route a { color: var(--gold-bright); text-decoration: underline; text-underline-offset: 3px; }
 .chips {
   display: flex;
   flex-wrap: wrap;
   gap: 7px;
-  margin: 18px 0 20px;
+  margin: 16px 0 10px;
   padding: 0;
   list-style: none;
 }
@@ -405,6 +432,9 @@ a { color: var(--gold-bright); }
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.cta-note-delivery { color: var(--cream); }
+.cta-note-delivery strong { color: var(--gold-bright); font-weight: 700; }
+.hero-route + .cta-row { margin-top: 12px; }
 .hero-visual {
   display: flex;
   justify-content: center;
@@ -429,6 +459,13 @@ a { color: var(--gold-bright); }
   border: 1px solid rgba(217, 176, 107, 0.45);
   box-shadow: 0 30px 60px -22px rgba(0, 0, 0, 0.75), 0 0 0 6px rgba(217, 176, 107, 0.05);
 }
+.cover-cap {
+  margin: 10px 0 0;
+  color: var(--muted);
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.55;
+}
 
 @media (min-width: 520px) {
   .cta-row { flex-direction: row; flex-wrap: wrap; }
@@ -444,7 +481,7 @@ a { color: var(--gold-bright); }
     gap: 48px;
   }
   .lead { font-size: 16px; }
-  .chips { margin: 22px 0 26px; }
+  .chips { margin: 18px 0 12px; }
   .cover-frame { width: min(380px, 100%); }
 }
 
@@ -975,6 +1012,17 @@ a { color: var(--gold-bright); }
   font-size: 12.5px;
   line-height: 1.6;
 }
+.delivery-compare {
+  margin: 0 0 12px;
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(217, 176, 107, 0.08);
+  color: var(--cream);
+  font-size: 12.5px;
+  line-height: 1.65;
+}
+.delivery-compare strong { color: var(--gold-bright); font-weight: 700; }
 .buy-buttons {
   display: grid;
   gap: 10px;
@@ -1055,20 +1103,38 @@ a { color: var(--gold-bright); }
   color: var(--cream);
   font-size: 13px;
   font-weight: 700;
-  line-height: 1.5;
+  line-height: 1.6;
   letter-spacing: -0.005em;
+}
+.cap-tag {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.5;
+  white-space: nowrap;
 }
 
 /* ---------- 무료로 먼저 (점수 테스트·트래커) ---------- */
 .free-strip {
-  margin: 16px 0 0;
-  padding: 13px 14px;
+  margin: 0;
+  padding: 12px 13px;
   border: 1px dashed var(--line);
   border-radius: 14px;
   background: rgba(217, 176, 107, 0.05);
 }
+.free-strip-note {
+  margin: 9px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
 .free-strip-title {
-  margin: 0 0 9px;
+  margin: 0 0 8px;
   color: var(--gold-bright);
   font-size: 13px;
   font-weight: 700;
